@@ -26,8 +26,8 @@ env:
   # The drive C system tree, published once as a release asset. Pinned by
   # checksum: it is 43 MB of guest software that every package lays down,
   # and a silently changed tree would ship to users unnoticed.
-  DRIVE_C_URL: https://github.com/shinogi-emu/shinogi/releases/download/drive-c-v3/freemint-install.zip
-  DRIVE_C_SHA256: 1cf40b6dbb72a5f80a300533bead03c5fc1f20e30af4d558d75e2369f122c176
+  DRIVE_C_URL: https://github.com/shinogi-emu/shinogi/releases/download/drive-c-v4/freemint-install.zip
+  DRIVE_C_SHA256: b8ae93a62284c895f27438f36b2d9ba0646b7999ee711d0f64297aa60185c5b6
 
 jobs:
   guest:

@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 env:
-  QEMU_REVISION: 4392d59761f463b062ca2bcfb9650ab52129f04b
+  QEMU_REVISION: 55a48459b9cc6e136af15f467d6427ea62cf4ce7
   # Prebuilt m68k-atari-mintelf toolchain, the same source FreeMiNT's own
   # CI uses. Note this publishes GCC 7.5.0: EmuTOS's ELF build passes
   # --param=min-pagesize=0, which does not exist before GCC 11 and is a
